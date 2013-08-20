@@ -1,4 +1,4 @@
-[owl-filter](https://github.com/phenoscape/owl-filter) is a preprocessor for SPARQL queries. It parses embedded OWL class expressions and uses an OWL reasoner to replace them with `FILTER` statements containing the URIs of subclasses of the given class expression (or superclasses, equivalent classes, or instances):
+[owl-filter](https://github.com/phenoscape/owl-filter) is a query expansion preprocessor for SPARQL. It parses embedded OWL class expressions and uses an OWL reasoner to replace them with `FILTER` statements containing the URIs of subclasses of the given class expression (or superclasses, equivalent classes, or instances):
 
 ```perl
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
