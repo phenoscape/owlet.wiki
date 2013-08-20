@@ -27,7 +27,6 @@ WHERE
 ?gene expressed_in ?structure .
 ?structure rdf:type ?structure_class .
 FILTER(?structure_class IN (ao:adductor_mandibulae, ao:constrictor_dorsalis, ...))
-?structure_class rdfs:subClassOf "ao:muscle and (ao:part_of some ao:head)"^^of:omn
 }
 ```
 
