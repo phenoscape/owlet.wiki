@@ -27,7 +27,7 @@ WHERE
 {
 ?gene expressed_in ?structure .
 ?structure rdf:type ?structure_class .
-# Filter constraining ?structure_class to the terms returned by the OWL query
+# Filter constraining ?structure_class to the terms returned by the OWL query:
 FILTER(?structure_class IN (ao:adductor_mandibulae, ao:constrictor_dorsalis, ...))
 }
 ```
