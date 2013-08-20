@@ -4,14 +4,14 @@
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX ao: <http://purl.obolibrary.org/obo/my-anatomy-ontology/>
-PREFIX of: <http://purl.org/phenoscape/owl-filter/syntax#>
+PREFIX os: <http://purl.org/phenoscape/owlet/syntax#>
 SELECT DISTINCT ?gene
 WHERE 
 {
 ?gene ao:expressed_in ?structure .
 ?structure rdf:type ?structure_class .
 # Triple pattern containing an OWL expression:
-?structure_class rdfs:subClassOf "ao:muscle and (ao:part_of some ao:head)"^^of:omn
+?structure_class rdfs:subClassOf "ao:muscle and (ao:part_of some ao:head)"^^os:omn
 }
 ```
 
@@ -21,7 +21,7 @@ becomes:
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX ao: <http://purl.obolibrary.org/obo/my-anatomy-ontology/>
-PREFIX of: <http://purl.org/phenoscape/owl-filter/syntax#>
+PREFIX os: <http://purl.org/phenoscape/owlet/syntax#>
 SELECT DISTINCT ?gene
 WHERE 
 {
