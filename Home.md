@@ -38,3 +38,5 @@ Some existing systems provide similar or related functionality:
 * and probably others
 
 However, unlike those systems, **owl-filter** can be used to combine any [OWL API](http://owlapi.sourceforge.net)-based reasoner with any SPARQL endpoint. Also, owl-filter SPARQL queries do not introduce any non-standard syntax and can be built with existing libraries such as [Jena](http://jena.apache.org).
+
+**owl-filter** is written in [Scala](http://www.scala-lang.org) but can be used in any Java application.
