@@ -1,4 +1,4 @@
-owl-filter is a preprocessor for SPARQL queries. It parses embedded OWL class expressions and replaces them with FILTER(IN(...)) statements containing the URIs of subclasses of the given class expression (or superclasses, equivalent classes, or instances):
+owl-filter is a preprocessor for SPARQL queries. It parses embedded OWL class expressions and replaces them with FILTER statements containing the URIs of subclasses of the given class expression (or superclasses, equivalent classes, or instances):
 
 ```
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
