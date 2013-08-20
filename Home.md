@@ -1,4 +1,4 @@
-owl-filter is a preprocessor for SPARQL queries. It parses embedded OWL class expressions and uses an OWL reasoner to replace them with `FILTER` statements containing the URIs of subclasses of the given class expression (or superclasses, equivalent classes, or instances):
+[owl-filter](https://github.com/phenoscape/owl-filter) is a preprocessor for SPARQL queries. It parses embedded OWL class expressions and uses an OWL reasoner to replace them with `FILTER` statements containing the URIs of subclasses of the given class expression (or superclasses, equivalent classes, or instances):
 
 ```perl
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
@@ -35,4 +35,4 @@ Some existing systems provide similar or related functionality:
 * [SPARQL-DL](http://www.w3.org/2001/sw/wiki/SPARQL-DL) (even more powerful in that DL expressions can contain variables)
 * and probably others
 
-However, unlike those systems, owl-filter can be used to combine any [OWL API](http://owlapi.sourceforge.net)-based OWL reasoner with any SPARQL endpoint. Also, owl-filter SPARQL queries do not introduce any non-standard syntax and can be built with existing libraries such as [Jena](http://jena.apache.org).
+However, unlike those systems, **owl-filter** can be used to combine any [OWL API](http://owlapi.sourceforge.net)-based OWL reasoner with any SPARQL endpoint. Also, owl-filter SPARQL queries do not introduce any non-standard syntax and can be built with existing libraries such as [Jena](http://jena.apache.org).
