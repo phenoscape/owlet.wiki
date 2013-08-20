@@ -35,4 +35,4 @@ Some existing systems provide similar or related functionality:
 * [SPARQL-DL](http://www.w3.org/2001/sw/wiki/SPARQL-DL) (even more powerful in that DL expressions can contain variables)
 * and probably others
 
-However unlike those systems, owl-filter can be used with any OWLAPI-based OWL reasoner and any SPARQL endpoint. Also, owl-filter SPARQL queries do not introduce any non-standard syntax and can be built with existing libraries such as [Jena](http://jena.apache.org).
+However, unlike those systems, owl-filter can be used with any OWLAPI-based OWL reasoner and any SPARQL endpoint. Also, owl-filter SPARQL queries do not introduce any non-standard syntax and can be built with existing libraries such as [Jena](http://jena.apache.org).
