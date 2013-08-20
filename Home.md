@@ -10,6 +10,7 @@ WHERE
 {
 ?gene expressed_in ?structure .
 ?structure rdf:type ?structure_class .
+# Triple pattern containing an OWL expression:
 ?structure_class rdfs:subClassOf "ao:muscle and (ao:part_of some ao:head)"^^of:omn
 }
 ```
@@ -26,6 +27,7 @@ WHERE
 {
 ?gene expressed_in ?structure .
 ?structure rdf:type ?structure_class .
+# Filter constraining ?structure_class to the terms returned by the OWL query
 FILTER(?structure_class IN (ao:adductor_mandibulae, ao:constrictor_dorsalis, ...))
 }
 ```
