@@ -40,3 +40,5 @@ Some existing systems provide similar or related functionality:
 However, unlike those systems, **owlet** can be used to combine any [OWL API](http://owlapi.sourceforge.net)-based reasoner with any SPARQL endpoint. Also, **owlet** SPARQL queries do not introduce any non-standard syntax and can be built with existing libraries such as [Jena](http://jena.apache.org).
 
 **owlet** is written in [Scala](http://www.scala-lang.org) but can be used in any Java application.
+
+Build status: ![Build status](https://travis-ci.org/phenoscape/owlet.png)
