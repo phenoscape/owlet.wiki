@@ -11,7 +11,7 @@ WHERE
 ?gene ao:expressed_in ?structure .
 ?structure rdf:type ?structure_class .
 # Triple pattern containing an OWL expression:
-?structure_class rdfs:subClassOf "ao:muscle and (ao:part_of some ao:head)"^^ow:omn
+?structure_class rdfs:subClassOf "ao:muscle and (ao:part_of some ao:head)"^^ow:omn .
 }
 ```
 
