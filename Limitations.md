@@ -11,3 +11,5 @@ WHERE
 ?muscle_type rdfs:subClassOf "ao:muscle and (ao:part_of some ?containing_structure)"^^ow:omn .
 }
 ```
+
+You can also see that this limitation prevents you from capturing variable parts of the OWL expression as values in the SELECT query results.
