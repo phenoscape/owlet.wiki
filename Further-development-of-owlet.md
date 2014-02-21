@@ -13,3 +13,4 @@ Owlet is currently working well as a triplestore-agnostic means to use rich DL q
 * Embedding owlet within a triplestore
   * The current version of owlet could be reimagined, in much less reusable but possibly more efficient way, as an implementation of a custom function within existing triplestore software.
   * Bigdata supports custom Java functions, but it seems like implementation of a [custom SERVICE](http://wiki.bigdata.com/wiki/index.php/FederatedQuery#Custom_Services) would be the correct way to integrate.
+  * An OWL API implementation of the OWL 2 Direct Semantics Entailment Regime (see above) could also be directly integrated into a Java-based triplestore (e.g. Bigdata).
