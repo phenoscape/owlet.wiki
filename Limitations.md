@@ -5,10 +5,9 @@ A major limitation of owlet is that the OWL expression cannot contain variables.
 SELECT DISTINCT ?gene
 WHERE 
 {
-?gene ao:expressed_in ?structure .
-?structure rdf:type ?structure_class .
-?containing_structure ex:in_subset ex:InterestingStructureGroup .
-# Triple pattern containing an OWL expression:
-?structure_class rdfs:subClassOf "ao:muscle and (ao:part_of some ?containing_structure)"^^ow:omn .
+?gene ao:expressed_in ?muscle .
+?muscle rdf:type ?muscle_type .
+?containing_structure ex:in_subset ex:InterestingStructureGroup . # use these tagged structures in the OWL expression
+?muscle_type rdfs:subClassOf "ao:muscle and (ao:part_of some ?containing_structure)"^^ow:omn .
 }
 ```
