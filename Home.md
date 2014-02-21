@@ -41,4 +41,7 @@ However, unlike those systems, **owlet** can be used to combine any [OWL API](ht
 
 **owlet** is written in [Scala](http://www.scala-lang.org) but can be used in any Java application.
 
+### See also
+* [owlet limitations](Limitations)
+
 Build status: ![Build status](https://travis-ci.org/phenoscape/owlet.png)
