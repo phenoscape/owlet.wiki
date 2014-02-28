@@ -43,5 +43,6 @@ However, unlike those systems, **owlet** can be used to combine any [OWL API](ht
 
 ### See also
 * [owlet limitations](Limitations)
+* [Further development](Further-development-of-owlet)
 
 Build status: ![Build status](https://travis-ci.org/phenoscape/owlet.png)
