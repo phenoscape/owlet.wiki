@@ -11,6 +11,7 @@ Owlet is currently working well as a triplestore-agnostic means to use rich DL q
   * Since the results would be returned to the calling SPARQL endpoint as value bindings (rather than by generating a FILTER), this would open the possibility of supporting variables within the OWL expressions. Performance could be quite poor if there are a large number of expression possibilities to evaluate, however this could be helped if the calling endpoint first evaluates the rest of the query and passes constraints within a VALUES clause.
   * A logical target for such a system would simply be a generic implementation of the full [OWL 2 Direct Semantics Entailment Regime](http://www.w3.org/TR/sparql11-entailment/#OWLDSEnRegime) over the OWL API reasoner interface (_Does this already exist?_). But with the addition of owlet's convenient embedded OWL syntax expressions.
     * A place to start: [Answering Queries over OWL Ontologies with SPARQL](http://ceur-ws.org/Vol-796/owled2011_submission_4.pdf)
+    * Or maybe: https://code.google.com/p/owl-bgp/
 * Embedding owlet within a triplestore
   * The current version of owlet could be reimagined, in much less reusable but possibly more efficient way, as an implementation of a custom function within existing triplestore software.
   * Bigdata supports custom Java functions, but it seems like implementation of a [custom SERVICE](http://wiki.bigdata.com/wiki/index.php/FederatedQuery#Custom_Services) would be the correct way to integrate.
